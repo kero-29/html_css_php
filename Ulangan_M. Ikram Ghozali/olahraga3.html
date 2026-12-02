@@ -1,0 +1,167 @@
+    <!DOCTYPE html>
+
+    <html lang="id">
+
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Layout Web Sederhana</title>
+      <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+    
+        body {
+          font-family: Arial, sans-serif;
+          background-color: #f2f2f2;
+        }
+    
+        header {
+          background-color: #00cccc;
+          color: white;
+          padding: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position:   relative;
+        }
+        header img {
+
+            height: 100px;
+            position: absolute;
+            left: 20px;
+        }
+        header h1 {
+            margin: 0 auto;
+        }
+    
+        nav {
+          background-color: #cccccc;
+          display: flex;
+          justify-content: center;
+          padding: 30px;
+        }
+    
+        nav a {
+          margin: 0 15px;
+          text-decoration: none;
+          color: #333;
+        }
+    
+        .container {
+          display: flex;
+          padding: 20px;
+        }
+    
+        .content {
+          flex: 3;
+          background-color: white;
+          padding: 20px;
+          margin-right: 20px;
+        }
+    
+        .content img {
+          width: 100%;
+          max-width: 300px;
+          float: left;
+          margin-right: 15px;
+        }
+    
+        .sidebar {
+          flex: 1;
+          background-color: #CC0000;
+          color: white;
+          padding: 20px;
+          border-radius: 15px;
+        }
+    
+        footer {
+          background-color: #66CCCC;
+          color: white;
+          text-align: center;
+          padding: 15px;
+          margin-top: 20px;
+        }
+      </style>
+    </head>
+    <body>
+    
+      <header>
+        <img src="logo.png">
+        <h1>INEWS</h1>
+      </header>
+    
+      <nav>
+        <a href="beranda.html">Beranda</a>
+        <a href="kesehatan.html">kesehatan</a>
+        <a href="olahraga.html">Olahraga</a>
+        <a href="ekonomi.html">Ekonomi</a>
+      </nav>
+    
+      <div class="container">
+        <div class="content">
+          <img src="olahraga3.jpg" alt="Gambar">
+          <center><h1>Priska Madelyn Nugroho Sukses Back-to-back Juara di ITF W15 Maanshan</h1></center>
+          <p>Priska Madelyn Nugroho kembali meraih prestasi gemilang di turnamen tenis internasional. Petenis 21 tahun itu sukses menyabet juara ITF W15 Maanshan yang digelar di China secara back-to-back dalam dua pekan ini.</p>
+            <br>
+            <p>
+              Kali ini, Priska menumbangkan petenis Thailand yang juga merupakan unggulan ketujuh, Peangtarn Plipuech, di final pada Minggu (25/5) dengan skor 2-0 (6-1 dan 6-2). Ini sekaligus menjadi gelar kesepuluh di sepanjang karier tenis profesionalnya.
+
+Pekan lalu, Priska juga juara di ajang yang sama. Sama-sama bermain di lapangan hard, bedanya di final pekan lalu, atlet kelahiran 29 Mei 2003 tersebut mengalahkan petenis tuan rumah bernama Zhu Chenting dengan skor 2-0 (6–2 dan 6–4).
+
+Saat ini, Priska Madelyn Nugroho menempati urutan ke-303 WTA tunggal. Namun, hasil itu baru berdasarkan keberhasilannya menjuarai ITF W15 Maanshan yang pertama.
+            </p>
+            <br>
+            <p>
+            ITF W15 Maanshan adalah salah satu turnamen tenis yang diselenggarakan ITF di seluruh dunia. Sebenarnya dalam kalender ITF, ada 19 turnamen tenis W15 di China, dengan 9 di antaranya digelar di Maanshan dan 8 sisanya dihelat di Jinan.</p>
+            <br>
+            <p>Tahun ini, Priska memang meraih banyak prestasi. Pada Maret lalu, ia dan petenis India bernama Ankita Raina berhasil menjuarai ganda ITF W75 Luan, China.</p>
+        </div>
+        <div class="sidebar">
+          <h2>Baca Lainnya</h2>
+          <br>
+          <ul>
+            <li>
+              <a href="olahraga.html">
+                <b>
+                Napoli Juara Liga Italia usai Bersaing Ketat hingga Pekan Terakhir
+                </b>
+              </a>
+            </li>
+            <br>
+            <li>
+              <a href="olahraga2.html">
+                <b>
+              Singapore Open: Sulit Keluar dari Tekanan, Jafar/Felisha Ditekuk China</li>
+              </a>
+              </b>
+            <br>
+            <li>
+              <a href="olahraga4.html">
+                <b>
+              Max Verstappen Bosan dengan GP Monaco: Sirkuitnya Gitu-gitu Saja</li>
+              </b>
+                </a>
+            <br>
+            <li>
+              <a href="olahraga5.html">
+                <b>
+                  Pelatih China soal Siasat Timnas Indonesia: Kami Akan Berani Menyerang
+                </b>
+              </a>
+            </li>
+            <br>
+          </ul>
+        </div>
+      </div>
+    
+      <footer>
+        <p>created by©MuhammadIkramGhozali</p>
+      </footer>
+    
+    </body>
+    </html>
+</body>
+</html>

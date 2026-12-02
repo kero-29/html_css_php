@@ -1,0 +1,171 @@
+    <!DOCTYPE html>
+
+
+
+    <html lang="id">
+
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Layout Web Sederhana</title>
+      <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+    
+        body {
+          font-family: Arial, sans-serif;
+          background-color: #f2f2f2;
+        }
+    
+        header {
+          background-color: #00cccc;
+          color: white;
+          padding: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position:   relative;
+        }
+        header img {
+
+            height: 100px;
+            position: absolute;
+            left: 20px;
+        }
+        header h1 {
+            margin: 0 auto;
+        }
+    
+        nav {
+          background-color: #cccccc;
+          display: flex;
+          justify-content: center;
+          padding: 30px;
+        }
+    
+        nav a {
+          margin: 0 15px;
+          text-decoration: none;
+          color: #333;
+        }
+    
+        .container {
+          display: flex;
+          padding: 20px;
+        }
+    
+        .content {
+          flex: 3;
+          background-color: white;
+          padding: 20px;
+          margin-right: 20px;
+        }
+    
+        .content img {
+          width: 100%;
+          max-width: 300px;
+          float: left;
+          margin-right: 15px;
+        }
+    
+        .sidebar {
+          flex: 1;
+          background-color: #CC0000;
+          color: white;
+          padding: 20px;
+          border-radius: 15px;
+        }
+    
+        footer {
+          background-color: #66CCCC;
+          color: white;
+          text-align: center;
+          padding: 15px;
+          margin-top: 20px;
+        }
+      </style>
+    </head>
+    <body>
+    
+      <header>
+        <img src="logo.png">
+        <h1>INEWS</h1>
+      </header>
+    
+      <nav>
+        <a href="beranda.html">Beranda</a>
+        <a href="kesehatan">Kesehatan</a>
+        <a href="olahraga.html">Olahraga</a>
+        <a href="ekonomi.html">Ekonomi</a>
+      </nav>
+    
+      <div class="container">
+        <div class="content">
+          <img src="kesehatan.webp" alt="Gambar">
+          <center><h1>Hyper-Personalization dalam Kesehatan: Rekomendasi Kesehatan yang Personal</h1></center>
+          <p>Di era di setiap individu memiliki kebutuhan kesehatan yang unik, aplikasi kebugaran seperti MyFitnessPal dan Fitbit telah mengubah cara kita mendekati pola hidup sehat. Mereka tidak lagi sekadar menyediakan saran umum, melainkan menggunakan data pengguna untuk menciptakan rekomendasi yang hyper-personalized. Bagaimana teknologi ini bekerja, dan mengapa program olahraga atau diet yang "satu untuk semua" mulai menjadi masa lalu?</p>
+            <br>
+            <p>Hiper-Personalisasi: Lebih dari Sekadar Hitung Kalori
+Hiper-personalisasi dalam kesehatan adalah pendekatan yang menggabungkan big data, kecerdasan buatan (AI), dan pemahaman mendalam tentang kebiasaan pengguna untuk memberikan panduan yang spesifik. Misalnya, jika tujuan Anda adalah menurunkan berat badan, aplikasi tidak hanya menghitung kebutuhan kalori, tetapi juga merancang program latihan yang sesuai dengan tingkat kebugaran, preferensi olahraga, hingga jadwal harian Anda.</p>
+            <br>
+            <p>Data: Kunci Menuju Rekomendasi yang Akurat
+Aplikasi kebugaran mengumpulkan dan menganalisis berbagai jenis data untuk membangun profil pengguna:
+1. Data Biometrik: Berat badan, detak jantung, kadar tidur (dari Fitbit atau Apple Watch), dan persentase lemak tubuh.
+2. Aktivitas Fisik: Frekuensi olahraga, jenis latihan yang sering dilakukan, durasi, serta intensitas (misal: apakah Anda lebih sering jalan kaki atau angkat beban?).
+3. Pola Makan: Asupan kalori, preferensi makanan (vegan, rendah garam), atau alergi (dicatat di MyFitnessPal).
+4. Tujuan Pengguna: Apakah ingin menurunkan berat badan, membangun otot, atau sekadar menjaga kebugaran?
+Dari data ini, algoritma machine learning menghasilkan pola dan rekomendasi yang dinamis. Contohnya, jika pengguna konsisten lari pagi tetapi berat badan tak kunjung turun, aplikasi mungkin menyarankan penyesuaian porsi makan atau variasi latihan kekuatan.</p>
+            <br>
+            <p>Kesimpulan
+Hiper-personalisasi telah membawa kita pada era di setiap individu bisa menjadi "pelatih" bagi dirinya sendiri. Dengan data sebagai dasar, aplikasi kebugaran tidak hanya membuat hidup sehat lebih mudah diakses, tetapi juga lebih manusiawi—karena memahami bahwa kebutuhan setiap orang berbeda. Tantangan ke depan adalah memastikan teknologi ini tetap etis, akurat, dan benar-benar memberdayakan pengguna, bukan sekadar mengumpulkan data. Bagaimanapun, tujuan akhirnya bukan hanya angka di timbangan, tetapi kualitas hidup yang lebih baik.</p>
+        </div>
+        <div class="sidebar">
+          <h2>Baca Lainnya</h2>
+          <br>
+          <ul>
+            <li>
+              <a href="kesehatan2.html">
+                <b>
+              Contoh Polis Asuransi Kesehatan dan Pengertiannya
+              </b>
+              </a>
+              </li>
+            <br>
+            <li>
+              <a href="kesehatan3.html">
+                <b>
+              PUASA: Ikatan Antara Kesehatan Fisik dan Psikis
+              </b>
+              </a>
+              </li>
+            <br>
+            <li>
+              <a href="kesehatan4.html">
+                <b>
+              Aktivitas Fisik dan Kesehatan Mental
+              </b>
+              </a>
+              </li>
+            <br>
+            <li>
+              <a href="kesehatan5.html">
+                <b>
+              Pengertian Senam Aerobik dan Manfaatnya bagi Kesehatan</li>
+              </b>
+              </a>
+            <br>
+          </ul>
+        </div>
+      </div>
+    
+      <footer>
+        <p>created by©MuhammadIkramGhozali</p>
+      </footer>
+    
+    </body>
+    </html>
+</body>
+</html>

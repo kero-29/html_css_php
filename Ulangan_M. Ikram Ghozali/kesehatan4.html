@@ -1,0 +1,179 @@
+    <!DOCTYPE html>
+
+    <html lang="id">
+
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Layout Web Sederhana</title>
+      <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+    
+        body {
+          font-family: Arial, sans-serif;
+          background-color: #f2f2f2;
+        }
+    
+        header {
+          background-color: #00cccc;
+          color: white;
+          padding: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position:   relative;
+        }
+        header img {
+
+            height: 100px;
+            position: absolute;
+            left: 20px;
+        }
+        header h1 {
+            margin: 0 auto;
+        }
+    
+        nav {
+          background-color: #cccccc;
+          display: flex;
+          justify-content: center;
+          padding: 30px;
+        }
+    
+        nav a {
+          margin: 0 15px;
+          text-decoration: none;
+          color: #333;
+        }
+    
+        .container {
+          display: flex;
+          padding: 20px;
+        }
+    
+        .content {
+          flex: 3;
+          background-color: white;
+          padding: 20px;
+          margin-right: 20px;
+        }
+    
+        .content img {
+          width: 100%;
+          max-width: 300px;
+          float: left;
+          margin-right: 15px;
+        }
+    
+        .sidebar {
+          flex: 1;
+          background-color: #CC0000;
+          color: white;
+          padding: 20px;
+          border-radius: 15px;
+        }
+    
+        footer {
+          background-color: #66CCCC;
+          color: white;
+          text-align: center;
+          padding: 15px;
+          margin-top: 20px;
+        }
+      </style>
+    </head>
+    <body>
+    
+      <header>
+        <img src="logo.png">
+        <h1>INEWS</h1>
+      </header>
+    
+      <nav>
+        <a href="beranda.html">Beranda</a>
+        <a href="kesehatan">Kesehatan</a>
+        <a href="olahraga.html">Olahraga</a>
+        <a href="ekonomi.html">Ekonomi</a>
+      </nav>
+    
+      <div class="container">
+        <div class="content">
+          <img src="kesehatan4.jpg" alt="Gambar">
+          <center><h1>Aktivitas Fisik dan Kesehatan Mental</h1></center>
+          <p>Dewasa ini, kesehatan mental semakin menjadi perhatian, terutama bagi mereka yang tengah berada di usia remaja dan juga mahasiswa. Ekspektasi sosial, tekanan akademik dan ekonomi, serta overthinking akan masa depan turut berkontribusi dalam permasalahan ini. Menurut data Kementrian Kesehatan dan beberapa riset ilmiah, tingkat penderita gangguan mental di usia muda cukup tinggi. Namun ternyata, salah satu cara yang paling mudah namun efektif dalam menjaga kesehatan mental yaitu dengan melakukan aktivitas fisik.</p>
+            <br>
+            <p>
+              Mengapa Aktivitas Fisik Dapat Meningkatkan Mood dan Kesehatan Mental?
+
+Ketika kita menggerakkan tubuh, otak pun turut merespons. Aktivitas fisik terbukti memicu pelepasan hormon seperti serotonin, dopamin, serta endorfin yang berperan dalam meningkatkan rasa bahagia dan menurunkan stres. Aktivitas fisik juga terbukti mampu meningkatkan aliran darah ke otak yang mampu membuat kita tetap fokus. Tak hanya itu, rutin bergerak juga mampu membuat tidur lebih nyenyak.
+
+Menurut riset STIKES Wira Medika Bali, remaja yang aktif bergerak memiliki kondisi mental yang baik. Hal ini menunjukkan bahwa aktivitas fisik tidak hanya berdampak pada kebugaran tubuh, namun juga emosional. Beberapa penelitian juga menunjukkan bahwa mereka yang rutin berolahraga cenderung mengalami stres akademik yang jauh lebih rendah. Hal ini mereka lakukan untuk memberi jeda dari aktivitas belajar yang seringkali memicu stres.
+            </p>
+            <br>
+            <p>Kamu Bisa Mulai dari Hal Kecil
+
+Masih banyak orang yang menganggap aktivitas fisik artinya harus lari marathon, pergi ke gym, atau harus punya peralatan khusus. Namun faktanya, aktivitas fisik cukup sederhana. Menurut Dr. Kelly McGonigal dalam bukunya yang berjudul The Joy of Movement, aktivitas fisik sederhana yang dilakukan secara rutin mampu meningkatkan kepuasan dan kebahagiaan hidup. Adapun beberapa aktivitas fisik sederhana, di antaranya:
+
+Berjalan kaki mengelilingi komplek.
+
+Naik turun tangga daripada menggunakan lift.
+
+Pergi bersepeda.</p>
+            <br>
+            <p>
+              Menjaga Konsistensi Lebih Penting daripada Intensitas
+
+Banyak orang merasa harus langsung melakukan aktivitas fisik dalam durasi panjang atau intensitas tinggi agar terlihat “serius” dalam menjaga kesehatan. Padahal, kunci utama yang sebenarnya adalah konsistensi. Lebih baik melakukan aktivitas ringan secara teratur setiap hari daripada olahraga berat namun hanya sesekali. Tubuh kita merespons rutinitas, dan dengan menjaga pola bergerak secara konsisten, otak juga akan beradaptasi dalam menciptakan rasa nyaman dan bahagia.</p>
+        </div>
+        <div class="sidebar">
+          <h2>Baca Lainnya</h2>
+          <br>
+          <ul>
+            <li>
+              <a href="kesehatan.html">
+                <b>
+                  Hyper-Personalization dalam Kesehatan: Rekomendasi Kesehatan yang Personal
+                </b>
+              </a>
+            </li>
+            <br>
+            <li>
+              <a href="kesehatan2.html">
+                <b>
+                  Contoh Polis Asuransi Kesehatan dan Pengertiannya
+                </b>
+              </a>
+            </li>
+            <br>
+            <li>
+              <a href="kesehatan3.html">
+                <b>
+                  PUASA: Ikatan Antara Kesehatan Fisik dan Psikis
+                </b>
+              </a>
+            </li>
+            <br>
+            <li>
+              <a href="kesehatan5.html">
+                <b>
+                  Pengertian Senam Aerobik dan Manfaatnya bagi Kesehatan
+                </b>
+              </a>
+            </li>
+            <br>
+          </ul>
+        </div>
+      </div>
+    
+      <footer>
+        <p>created by©MuhammadIkramGhozali</p>
+      </footer>
+    
+    </body>
+    </html>
+</body>
+</html>

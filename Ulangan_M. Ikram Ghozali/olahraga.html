@@ -1,0 +1,163 @@
+    <!DOCTYPE html>
+
+    <html lang="id">
+
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Layout Web Sederhana</title>
+      <style>
+        * {
+          box-sizing: border-box;
+          margin: 0;
+          padding: 0;
+        }
+    
+        body {
+          font-family: Arial, sans-serif;
+          background-color: #f2f2f2;
+        }
+    
+        header {
+          background-color: #00cccc;
+          color: white;
+          padding: 50px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          position:   relative;
+        }
+        header img {
+
+            height: 100px;
+            position: absolute;
+            left: 20px;
+        }
+        header h1 {
+            margin: 0 auto;
+        }
+    
+        nav {
+          background-color: #cccccc;
+          display: flex;
+          justify-content: center;
+          padding: 30px;
+        }
+    
+        nav a {
+          margin: 0 15px;
+          text-decoration: none;
+          color: #333;
+        }
+    
+        .container {
+          display: flex;
+          padding: 20px;
+        }
+    
+        .content {
+          flex: 3;
+          background-color: white;
+          padding: 20px;
+          margin-right: 20px;
+        }
+    
+        .content img {
+          width: 100%;
+          max-width: 300px;
+          float: left;
+          margin-right: 15px;
+        }
+    
+        .sidebar {
+          flex: 1;
+          background-color: #CC0000;
+          color: white;
+          padding: 20px;
+          border-radius: 15px;
+        }
+    
+        footer {
+          background-color: #66CCCC;
+          color: white;
+          text-align: center;
+          padding: 15px;
+          margin-top: 20px;
+        }
+      </style>
+    </head>
+    <body>
+    
+      <header>
+        <img src="logo.png">
+        <h1>INEWS</h1>
+      </header>
+    
+      <nav>
+        <a href="beranda.html">Beranda</a>
+        <a href="kesehatan.html">kesehatan</a>
+        <a href="olahraga.html">Olahraga</a>
+        <a href="ekonomi.html">Ekonomi</a>
+      </nav>
+    
+      <div class="container">
+        <div class="content">
+          <img src="olahraga.webp" alt="Gambar">
+          <center><h1>Napoli Juara Liga Italia usai Bersaing Ketat hingga Pekan Terakhir</h1></center>
+          <p>Napoli berhasil meraih Scudetto musim 2024/25. Kepastian didapatkan usai Napoli menang 2-0 atas Cagliari di pekan ke-38 Liga Italia, Sabtu (24/5) dini hari WIB.</p>
+            <br>
+            <p>Kemenangan itu membuat Napoli finis dengan poin 82. Cuma berbeda satu angka dari Inter Milan yang ada di posisi kedua.</p>
+            <br>
+            <p>Gol-gol Napoli di laga ini dibuat oleh Scott McTominay di menit ke-42. Kemudian, Romelu Lukaku menggandakan keunggulan pada menit ke-51.
+Ini merupakan gelar Scudetto keempat untuk Napoli. Sebelumnya, mereka bisa meraih pada musim 1986/87, 1989/90, dan 2022/23.</p>
+            <br>
+            <p>Pada musim ini, kiprah Napoli juga ciamik. Dari 38 pertandingan, mereka cuma kalah empat kali dan sukses memetik 24 kemenangan.</p>
+        </div>
+        <div class="sidebar">
+          <h2>Baca Lainnya</h2>
+          <br>
+          <ul>
+            <li>
+              <a href="olahraga2.html">
+                <b>
+                  Singapore Open: Sulit Keluar dari Tekanan, Jafar/Felisha Ditekuk China
+                </b>
+              </a>
+            </li>
+            <br>
+            <li>
+              <a href="olahraga3.html">
+                <b>
+                  Priska Madelyn Nugroho Sukses Back-to-back Juara di ITF W15 Maanshan
+                </b>
+              </a>
+            </li>
+            <br>
+            <li>
+              <a href="olahraga4.html">
+                <b>
+                  Max Verstappen Bosan dengan GP Monaco: Sirkuitnya Gitu-gitu Saja
+                </b>
+              </a>
+            </li>
+            <br>
+            <li>
+              <a href="olahraga5.html">
+                <b>
+                  Pelatih China soal Siasat Timnas Indonesia: Kami Akan Berani Menyerang
+                </b>
+              </a>
+            </li>
+            <br>
+          </ul>
+        </div>
+      </div>
+    
+      <footer>
+        <p>created by©MuhammadIkramGhozali</p>
+      </footer>
+    
+    </body>
+    </html>
+</body>
+</html>
